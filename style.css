@@ -369,3 +369,162 @@ body {
     }
 
 }
+
+/* ===================================
+   FEATURED COLLECTION SECTION
+=================================== */
+
+.featured-section {
+    padding: 90px 0;
+    background-color: #101010;
+}
+
+/* Featured Card */
+
+.featured-card {
+    height: 100%;
+    background-color: #1b1b1b;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.featured-card:hover {
+    transform: translateY(-10px);
+    border-color: #d4af37;
+    box-shadow: 0 12px 35px rgba(212, 175, 55, 0.15);
+}
+
+/* Watch Image */
+
+.featured-image {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.featured-card:hover .featured-image img {
+    transform: scale(1.08);
+}
+
+/* Badge */
+
+.featured-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #d4af37;
+    color: #101010;
+    padding: 7px 12px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 3px;
+}
+
+/* Card Information */
+
+.featured-info {
+    padding: 25px;
+}
+
+.featured-category {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.featured-info h4 {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.featured-description {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+/* Price and Button */
+
+.featured-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.featured-bottom h5 {
+    color: #d4af37;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.featured-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 9px 13px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.featured-btn:hover {
+    background-color: #d4af37;
+    color: #101010;
+}
+
+/* Responsive Design */
+
+@media (max-width: 767px) {
+
+    .featured-section {
+        padding: 60px 0;
+    }
+
+    .featured-image {
+        height: 250px;
+    }
+
+    .featured-info {
+        padding: 18px;
+    }
+
+    .featured-description {
+        min-height: auto;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .featured-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .featured-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}
